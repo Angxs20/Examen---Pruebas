@@ -9,7 +9,7 @@ const Todos = ({ todos, error }) => {
         <ul>
           {todos &&
             todos.map((todo) => (
-              <li key={todo.id} className="Todo">
+              <li key={todo.id} className="Todo" data-testid="lista">
                 {todo.title}
               </li>
             ))}

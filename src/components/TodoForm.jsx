@@ -18,7 +18,7 @@ const TodoForm = ({ addTodo }) => {
         value={value}
         onChange={(e) => setValue(e.target.value)}
       />
-      <button type="submit" className="todo-btn">
+      <button type="submit" className="todo-btn" data-testid="add">
         Add Todo
       </button>
     </form>
